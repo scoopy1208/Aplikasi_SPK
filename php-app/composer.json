@@ -1,0 +1,14 @@
+{
+  "name": "workspace/php-app",
+  "description": "Native PHP app with simple router, SQLite auth and tasks",
+  "type": "project",
+  "require": {
+    "ext-pdo": "*",
+    "ext-pdo_sqlite": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  }
+}
